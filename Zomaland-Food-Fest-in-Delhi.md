@@ -1,5 +1,3 @@
-# **Zomaland Food Fest in Delhi**
-
 ![](https://fever.imgix.net/plan/photo/4c9928fe-5dc4-11e8-b7ee-067dfd978c4d.jpg?auto=compress&auto=format&fm=jpg&w=550&h=550)
 
 Are you folks searching for probably a fest that brings alive your innermost and deepest food cravings? What about a truly awesome food fest which takes the very best of foods from all around the planet and takes it to you?
